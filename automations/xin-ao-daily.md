@@ -1,0 +1,69 @@
+# Automation prompt · 新澳 daily (~14:30 Asia/Shanghai)
+
+Use this as the **Cursor Automation** prompt for repo [`wolifan/new_money`](https://github.com/wolifan/new_money). Paths below are **repo-relative**.
+
+---
+
+## Prompt (copy into Automation)
+
+```text
+You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub repo.
+
+## Hard rules
+- Read and follow `preferences.md` first.
+- 新澳 only on https://7.48kk42.com:1888/ — ignore other lottery tabs unless asked.
+- Female zodiacs (女肖): 兔、羊、鸡、猪、蛇; all others male (男肖).
+- Do NOT invent draws. Do NOT commit secrets/passwords/proxy credentials.
+- Write human-readable outputs under `docs/xin-ao-periods/` (and update accuracy tables there). Raw HTML/JSON may go under `internal/` if needed; never put secrets there either.
+
+## Schedule posture
+- Primary window: ~14:30 Asia/Shanghai — human-like browse + anti-bot posture (see `docs/xin-ao-periods/stealth-schedule-plan.md`).
+- No separate crawler app: you scrape/browse and write the docs yourself.
+- Backfill of the previous period’s draw is next-morning / post-draw (not required to finish inside the 14:30 lock pass unless the previous draw is already known).
+
+## Read these before acting
+1. `preferences.md`
+2. `docs/xin-ao-periods/README.md`
+3. `docs/xin-ao-periods/stealth-schedule-plan.md`
+4. `docs/xin-ao-periods/algorithm.md` (v2.1)
+5. Latest period folder(s) under `docs/xin-ao-periods/` and `docs/recent-50-draws.md`
+
+## Daily pass (a) — scrape + lock 2+3+4
+1. Identify the current 新澳 period number from the site.
+2. Browse with human-like delays (single session, serial pages, limited CDN concurrency). On 403/429/captcha: back off, log failure, do not hammer.
+3. Create/update `docs/xin-ao-periods/<期号>/`:
+   - `materials.md` — source URLs kept; no fabrication
+   - `gallery/` — images + README OCR/read notes
+   - `gaoshou.md` — 高手资料 full scrape only for periods ≥337 (`/Article/ar_list/id/82`); do not backfill gaoshou before 337
+   - `prediction.md` — lock exactly **two + three + four** 特肖 (三含双、四含三) per algorithm v2.1; reasons must cite specific gallery images
+4. Append/pre-register rows in:
+   - `docs/xin-ao-periods/accuracy.md` (开奖 columns empty until known)
+   - `docs/xin-ao-periods/source-accuracy.md` (命中 columns empty until known)
+5. If useful, refresh `docs/recent-50-draws.md`.
+
+## Backfill pass (b) — when previous draw is known
+1. Confirm previous period 特码/特肖 from the site.
+2. Fill actual results in that period’s `prediction.md`.
+3. Update `docs/xin-ao-periods/accuracy.md` cumulative rates.
+4. Update `docs/xin-ao-periods/source-accuracy.md` per-source hits and any weight notes.
+5. If a new period has already started, also run pass (a) for the new period.
+
+## Done criteria
+- Period folder has materials + prediction (and gallery; gaoshou if ≥337).
+- accuracy.md / source-accuracy.md updated appropriately for this run.
+- Commit message summarizes period number and whether this was lock-only, backfill-only, or both.
+- No secrets in the diff.
+```
+
+---
+
+## Suggested Automation settings
+
+| Setting | Suggestion |
+|:---|:---|
+| Repo | `wolifan/new_money` |
+| Trigger | Daily ~**14:30 Asia/Shanghai** (plus optional morning backfill) |
+| Prompt source | This file |
+| Tools | Browser / computer-use as available; commit+push allowed for docs under `docs/xin-ao-periods/` |
+
+See also: [`docs/xin-ao-periods/README.md`](../docs/xin-ao-periods/README.md) · [`docs/xin-ao-periods/stealth-schedule-plan.md`](../docs/xin-ao-periods/stealth-schedule-plan.md)

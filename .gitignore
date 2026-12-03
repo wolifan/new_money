@@ -1,0 +1,11 @@
+# Secrets / local env — never commit
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets/
+.secrets/
+**/proxy*.txt
+**/password*
+**/passwd*
