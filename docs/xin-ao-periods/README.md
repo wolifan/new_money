@@ -1,13 +1,13 @@
 # 新澳按期资料与双 / 三 / 四特肖工作流
 
 父目录：`docs/xin-ao-periods/`  
-每期一个子文件夹，以**期号**命名（例：`337/`）。
+每期一个子文件夹，以**期号**命名（例：`339/`）。
 
 站点：https://7.48kk42.com:1888/ · **仅新澳**  
 女肖＝兔羊鸡猪蛇；其余男肖。
 
 **执行**：本工作流由 **本 Project 的 AI Agent** 完成（用户要求、Cloud 定时、或约 **14:30 Asia/Shanghai**）。  
-**资料白名单**：[`materials-allowlist.md`](./materials-allowlist.md)（**无 am1x**；图库非整包）  
+**资料白名单**（**冻结**）：[`materials-allowlist.md`](./materials-allowlist.md)（**无 am1x**；图库非整包）——抓取范围勿改，除非用户明确要求改白名单；日常只改 [`algorithm.md`](./algorithm.md) 计分。  
 **拟人抓取计划**：[`stealth-schedule-plan.md`](./stealth-schedule-plan.md)
 
 ---
@@ -16,11 +16,11 @@
 
 ### (a) 当日：抓料 + 锁定双 / 三 / 四特肖
 
-1. Agent 按 [`materials-allowlist.md`](./materials-allowlist.md) 抓取站点最新「新澳」当期资料（首页白名单栏目、专栏折叠类、白名单图文、高手资料等）——**不抓 am1x、不整包图库**——目标窗口 **~14:30 Asia/Shanghai**，见 [`stealth-schedule-plan.md`](./stealth-schedule-plan.md)。  
-2. 新建 / 更新 `docs/xin-ao-periods/<期号>/`：  
+1. Agent 按 [`materials-allowlist.md`](./materials-allowlist.md) 抓取站点最新「新澳」当期资料（首页白名单栏目、专栏折叠类、白名单图文、高手资料等）——**不抓 am1x、不整包图库、不改白名单**——目标窗口 **~14:30 Asia/Shanghai**，见 [`stealth-schedule-plan.md`](./stealth-schedule-plan.md)。  
+2. 新建 / 更新 `docs/xin-ao-periods/<期号>/`（仅 **≥339**）：  
    - `materials.md` — 资料汇编（按白名单分节；保留来源 URL；不编造）  
    - `gallery/` — **仅白名单图文** + README 读图  
-   - `gaoshou.md` — 高手资料（≥337）  
+   - `gaoshou.md` — 高手资料（≥337；归档期次从 339 起）  
    - `prediction.md` — **并行锁定** 2 + 3 + 4 特肖（三含双、四含三）  
    - 计分按 [`algorithm.md`](./algorithm.md) v2.1（无 am1x）；理由必引白名单图库  
 3. 在 [`accuracy.md`](./accuracy.md) 追加双/三/四特肖行（开奖列空）  
@@ -41,22 +41,22 @@
 ```
 docs/xin-ao-periods/
   README.md
-  materials-allowlist.md    ← 资料白名单（canonical）
+  materials-allowlist.md    ← 资料白名单（canonical · 冻结）
   stealth-schedule-plan.md  ← ~14:30 拟人抓取计划（AI 执行）
-  accuracy.md               ← 双 + 三 + 四特肖
-  source-accuracy.md        ← 栏目/来源命中
-  algorithm.md
-  <期号>/
+  accuracy.md               ← 双 + 三 + 四特肖（起点 339）
+  source-accuracy.md        ← 栏目/来源命中（起点 339）
+  algorithm.md              ← 可调计分；勿顺手改白名单
+  <期号≥339>/
     materials.md
     prediction.md
-    gaoshou.md              ← ≥337
+    gaoshou.md
     gallery/                ← 仅白名单图文
 ```
 
 ## 现有期次
 
-- **命中统计起点：339**（`accuracy.md` / `source-accuracy.md` 已清掉 335–338 累计行）
-- [`335/`](./335/)–[`338/`](./338/) — **资料/预测归档保留**；开奖结果写在各期 `prediction.md`，**不计入**现行命中累计
+- **资料归档起点：339**（335–338 期文件夹与 pre-339 dumps 已删除）
+- **命中统计起点：339**（`accuracy.md` / `source-accuracy.md`）
 - [`339/`](./339/) — 白名单重归后锁 双兔/猪 · 三兔/猪/鼠 · 四兔/猪/鼠/龙（无 am1x；无旺旺）；开码待回填
 
 算法：[`algorithm.md`](./algorithm.md) · 白名单：[`materials-allowlist.md`](./materials-allowlist.md) · 栏目统计：[`source-accuracy.md`](./source-accuracy.md)  

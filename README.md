@@ -11,26 +11,32 @@ This repository is the **GitHub mirror** of the New_Money Project’s 新澳 wor
 
 Site: https://7.48kk42.com:1888/ · **新澳 only**.
 
+## Hard rules (going forward)
+
+- **Materials archive starts at 339** — keep only `docs/xin-ao-periods/{期号}/` for periods **≥339**.
+- **Materials allowlist is frozen** — scrape exactly `docs/xin-ao-periods/materials-allowlist.md`. Do **not** change what is scraped unless the user explicitly asks to change the allowlist.
+- **Algorithm only** — tune scoring / locks in `docs/xin-ao-periods/algorithm.md` (and related accuracy notes) without expanding or shrinking scrape targets.
+- **Accuracy baseline = 339** — `accuracy.md` / `source-accuracy.md` restart at 339; keep `docs/recent-50-draws.md`.
+
 ## Key paths
 
 | Path | Role |
 |:---|:---|
-| [`preferences.md`](./preferences.md) | Project rules (zodiac sexes, algorithm pointers, schedule) |
+| [`preferences.md`](./preferences.md) | Project rules (zodiac sexes, frozen allowlist, algorithm pointers, schedule) |
 | [`docs/xin-ao-periods/`](./docs/xin-ao-periods/) | Period workflow root |
 | [`docs/xin-ao-periods/README.md`](./docs/xin-ao-periods/README.md) | Daily (a)/(b) steps |
-| [`docs/xin-ao-periods/algorithm.md`](./docs/xin-ao-periods/algorithm.md) | Prediction algorithm v2.1 |
-| [`docs/xin-ao-periods/accuracy.md`](./docs/xin-ao-periods/accuracy.md) | 双 / 三 / 四特肖 hit tables |
-| [`docs/xin-ao-periods/source-accuracy.md`](./docs/xin-ao-periods/source-accuracy.md) | Per-source hit tracking |
+| [`docs/xin-ao-periods/algorithm.md`](./docs/xin-ao-periods/algorithm.md) | Prediction algorithm v2.1 (tunable) |
+| [`docs/xin-ao-periods/materials-allowlist.md`](./docs/xin-ao-periods/materials-allowlist.md) | **Frozen** scrape allowlist |
+| [`docs/xin-ao-periods/accuracy.md`](./docs/xin-ao-periods/accuracy.md) | 双 / 三 / 四特肖 hit tables (from 339) |
+| [`docs/xin-ao-periods/source-accuracy.md`](./docs/xin-ao-periods/source-accuracy.md) | Per-source hit tracking (from 339) |
 | [`docs/xin-ao-periods/stealth-schedule-plan.md`](./docs/xin-ao-periods/stealth-schedule-plan.md) | ~14:30 human-like scrape plan |
-| [`docs/xin-ao-periods/<期号>/`](./docs/xin-ao-periods/) | `materials.md`, `prediction.md`, `gallery/`, `gaoshou.md` (≥337) |
+| [`docs/xin-ao-periods/<期号≥339>/`](./docs/xin-ao-periods/) | `materials.md`, `prediction.md`, `gallery/`, `gaoshou.md` |
 | [`docs/recent-50-draws.md`](./docs/recent-50-draws.md) | Recent draw history |
 | [`automations/xin-ao-daily.md`](./automations/xin-ao-daily.md) | Cursor Automation prompt (repo-relative) |
 
 ## Period folders present
 
-- `docs/xin-ao-periods/335/` — materials, prediction, gallery  
-- `docs/xin-ao-periods/336/` — materials, prediction, gallery  
-- `docs/xin-ao-periods/337/` — materials, prediction, gallery, gaoshou  
+- `docs/xin-ao-periods/339/` — materials, prediction, gallery, gaoshou
 
 ## Automations
 

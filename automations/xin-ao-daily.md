@@ -13,6 +13,8 @@ You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub re
 - Read and follow `preferences.md` first.
 - 新澳 only on https://7.48kk42.com:1888/ — ignore other lottery tabs unless asked.
 - Female zodiacs (女肖): 兔、羊、鸡、猪、蛇; all others male (男肖).
+- Materials archive starts at **339** (only create/update period folders ≥339).
+- Materials allowlist is **frozen**: scrape exactly `docs/xin-ao-periods/materials-allowlist.md`. Do NOT change scrape targets unless the user explicitly asks to change the allowlist. Tune algorithm/scoring only.
 - Do NOT invent draws. Do NOT commit secrets/passwords/proxy credentials.
 - Write human-readable outputs under `docs/xin-ao-periods/` (and update accuracy tables there). Raw HTML/JSON may go under `internal/` if needed; never put secrets there either.
 
@@ -36,7 +38,7 @@ You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub re
 4. Create/update `docs/xin-ao-periods/<期号>/`:
    - `materials.md` — organized by allowlist; source URLs kept; no fabrication; include 平三+7 禁三肖 formula instance
    - `gallery/` — **allowlisted 图文 only** + README OCR/read notes
-   - `gaoshou.md` — 高手资料 full scrape only for periods ≥337 (`/Article/ar_list/id/82`); do not backfill gaoshou before 337
+   - `gaoshou.md` — 高手资料 full scrape (`/Article/ar_list/id/82`); archive periods are ≥339
    - `prediction.md` — lock exactly **two + three + four** 特肖 (三含双、四含三) per algorithm v2.1 (no am1x); reasons must cite specific allowlisted gallery images
 5. Append/pre-register rows in:
    - `docs/xin-ao-periods/accuracy.md` (开奖 columns empty until known)
@@ -51,8 +53,8 @@ You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub re
 5. If a new period has already started, also run pass (a) for the new period.
 
 ## Done criteria
-- Period folder has materials + prediction (and gallery; gaoshou if ≥337).
-- accuracy.md / source-accuracy.md updated appropriately for this run.
+- Period folder (≥339) has materials + prediction + gallery + gaoshou.
+- accuracy.md / source-accuracy.md updated appropriately for this run (baseline from 339).
 - Commit message summarizes period number and whether this was lock-only, backfill-only, or both.
 - No secrets in the diff.
 ```
