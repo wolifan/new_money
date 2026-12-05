@@ -20,7 +20,7 @@
 2. 新建 / 更新 `docs/xin-ao-periods/<期号>/`（仅 **≥339**）：  
    - `materials.md` — 资料汇编（按白名单分节；保留来源 URL；不编造）  
    - `gallery/` — **仅白名单图文** + README 读图  
-   - `gaoshou.md` — 高手资料（≥337；归档期次从 339 起）  
+   - `gaoshou.md` — 高手资料（活期 ≥339）  
    - `prediction.md` — **并行锁定** 2 + 3 + 4 特肖（三含双、四含三）  
    - 计分按 [`algorithm.md`](./algorithm.md) v2.1（无 am1x）；理由必引白名单图库  
 3. 在 [`accuracy.md`](./accuracy.md) 追加双/三/四特肖行（开奖列空）  
@@ -55,8 +55,7 @@ docs/xin-ao-periods/
 
 ## 现有期次
 
-- **资料归档起点：339**（335–338 期文件夹与 pre-339 dumps 已删除）
-- **命中统计起点：339**（`accuracy.md` / `source-accuracy.md`）
+- **资料 / 算法 / 命中起点：339**（pre-339 期文件夹、dumps、算法复盘已删）
 - [`339/`](./339/) — 白名单重归后锁 双兔/猪 · 三兔/猪/鼠 · 四兔/猪/鼠/龙（无 am1x；无旺旺）；开码待回填
 
 算法：[`algorithm.md`](./algorithm.md) · 白名单：[`materials-allowlist.md`](./materials-allowlist.md) · 栏目统计：[`source-accuracy.md`](./source-accuracy.md)  

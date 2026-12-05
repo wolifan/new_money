@@ -28,7 +28,7 @@ You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub re
 2. `docs/xin-ao-periods/materials-allowlist.md` (canonical allowlist; DROP am1x; no gallery dump)
 3. `docs/xin-ao-periods/README.md`
 4. `docs/xin-ao-periods/stealth-schedule-plan.md`
-5. `docs/xin-ao-periods/algorithm.md` (v2.1, no am1x)
+5. `docs/xin-ao-periods/algorithm.md` (v2.1 from 339, no am1x; no pre-339 post-mortems)
 6. Latest period folder(s) under `docs/xin-ao-periods/` and `docs/recent-50-draws.md`
 
 ## Daily pass (a) — scrape + lock 2+3+4

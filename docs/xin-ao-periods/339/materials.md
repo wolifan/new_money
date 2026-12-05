@@ -294,7 +294,7 @@ CDN：`https://gp.tuku8.fit/Uploads/pic/114109…114112/2026339.jpg` → [`galle
 
 ---
 
-## 17. KEEP · 高手资料（≥337 全抓）
+## 17. KEEP · 高手资料（全抓）
 
 全文见 [`gaoshou.md`](./gaoshou.md)（126 条级列表；详情 ≥339）。计分仅用当期行。
 

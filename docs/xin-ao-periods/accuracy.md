@@ -10,7 +10,7 @@
 - 工作流：[`README.md`](./README.md) · 算法：[`algorithm.md`](./algorithm.md)
 - **栏目级命中**：[`source-accuracy.md`](./source-accuracy.md)（首页阶梯 / AAA / 四不像 / 杀料 / 图库 / 高手资料 / 平三+7 等；**am1x 已退役**）
 - 白名单：[`materials-allowlist.md`](./materials-allowlist.md)
-- 说明：**资料归档起点 339**（335–338 期文件夹已删除）；命中行与累计自 339 起重算。近 50 期开奖见 [`../recent-50-draws.md`](../recent-50-draws.md)（**不变**）
+- 说明：**资料 / 算法 / 命中起点均为 339**。近 50 期开奖见 [`../recent-50-draws.md`](../recent-50-draws.md)（**不变**）
 
 ---
 
