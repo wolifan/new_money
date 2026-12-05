@@ -55,12 +55,10 @@ docs/xin-ao-periods/
 
 ## 现有期次
 
-- [`335/`](./335/) — 双马/鸡 · 三马/鸡/龙 · 开鸡（双/三=1）；栏目命中已入 source-accuracy  
-- [`336/`](./336/) — 双牛/猴 · 三牛/猴/龙 · 开蛇（双/三=0）；栏目命中已入 source-accuracy  
-- [`337/`](./337/) — 双虎/兔 · 三虎/兔/狗 · 四虎/兔/狗/猪 · 开**蛇02**（双/三/四=0）；栏目命中已入 source-accuracy  
-- [`338/`](./338/) — 双马/龙 · 三马/龙/猴 · 四马/龙/猴/鼠 · 开**牛42**（双/三/四=0）；栏目命中已入 source-accuracy  
-- [`339/`](./339/) — 白名单重归后锁 双兔/猪 · 三兔/猪/鼠 · 四兔/猪/鼠/龙（无 am1x）；开码待回填  
+- **命中统计起点：339**（`accuracy.md` / `source-accuracy.md` 已清掉 335–338 累计行）
+- [`335/`](./335/)–[`338/`](./338/) — **资料/预测归档保留**；开奖结果写在各期 `prediction.md`，**不计入**现行命中累计
+- [`339/`](./339/) — 白名单重归后锁 双兔/猪 · 三兔/猪/鼠 · 四兔/猪/鼠/龙（无 am1x；无旺旺）；开码待回填
 
 算法：[`algorithm.md`](./algorithm.md) · 白名单：[`materials-allowlist.md`](./materials-allowlist.md) · 栏目统计：[`source-accuracy.md`](./source-accuracy.md)  
 抓取日程：[`stealth-schedule-plan.md`](./stealth-schedule-plan.md)  
-历史开奖：[`../recent-50-draws.md`](../recent-50-draws.md)（**不能**单独支撑栏目命中）
+历史开奖：[`../recent-50-draws.md`](../recent-50-draws.md)（**不变**；**不能**单独支撑栏目命中）

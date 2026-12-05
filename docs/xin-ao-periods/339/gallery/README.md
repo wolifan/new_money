@@ -7,7 +7,7 @@
 - 美女报码：`https://gp.tuku8.fit/Uploads/pic/{id}/2026339.jpg`
 - 看图找生肖另源：`https://amtk.tuku99988.com/galleryfiles/system/big-pic/col/2026/339/ktzsx.jpg`
 - **已删除**本期 listul 整包中非白名单图片（约 104 张）
-- **旺旺心水**：本期站点未见独立文件 → 缺口
+- **旺旺心水图文**：已从白名单 DROP（站点未见），不再记缺口
 
 ## 读图共识（白名单）
 
