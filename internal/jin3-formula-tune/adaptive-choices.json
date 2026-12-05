@@ -1,0 +1,2386 @@
+{
+  "trail10_all": [
+    {
+      "qishu": 240,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 241,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 242,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 243,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 244,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 245,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 246,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 247,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 248,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 249,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 250,
+      "formula": "平一+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 251,
+      "formula": "平一+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 252,
+      "formula": "平一+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 253,
+      "formula": "平一-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 254,
+      "formula": "平一-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 255,
+      "formula": "平一-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 256,
+      "formula": "平一-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 257,
+      "formula": "平一-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 258,
+      "formula": "平一-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 259,
+      "formula": "平一-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 260,
+      "formula": "平一-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 261,
+      "formula": "平一-1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 262,
+      "formula": "平二-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 263,
+      "formula": "平二-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 264,
+      "formula": "平二-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 265,
+      "formula": "平一-3",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 266,
+      "formula": "平六-2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 267,
+      "formula": "平四+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 268,
+      "formula": "平四+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 269,
+      "formula": "平二+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 270,
+      "formula": "平五-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 271,
+      "formula": "平五-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 272,
+      "formula": "平五-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 273,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 274,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 275,
+      "formula": "平五+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 276,
+      "formula": "平五-1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 277,
+      "formula": "平六+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 278,
+      "formula": "平六+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 279,
+      "formula": "平六+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 280,
+      "formula": "平六+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 281,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 282,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 283,
+      "formula": "平二-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 284,
+      "formula": "平二-1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 285,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 286,
+      "formula": "平四-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 287,
+      "formula": "平四-1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 288,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 289,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 290,
+      "formula": "平二-2",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 291,
+      "formula": "平五-3",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 292,
+      "formula": "平三-5",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 293,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 294,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 295,
+      "formula": "平三+2",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 296,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 297,
+      "formula": "平二+4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 298,
+      "formula": "平二+4",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 299,
+      "formula": "平五-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 300,
+      "formula": "平四-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 301,
+      "formula": "平四-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 302,
+      "formula": "平二-3",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 303,
+      "formula": "平二+2",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 304,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 305,
+      "formula": "平五+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 306,
+      "formula": "平二-3",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 307,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 308,
+      "formula": "平一-1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 309,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 310,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 311,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 312,
+      "formula": "平五-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 313,
+      "formula": "平五-1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 314,
+      "formula": "平四+3",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 315,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 316,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 317,
+      "formula": "平二+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 318,
+      "formula": "平二+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 319,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 320,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 321,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 322,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 323,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 324,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 325,
+      "formula": "平三-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 326,
+      "formula": "平三-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 327,
+      "formula": "平三-1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 328,
+      "formula": "平四+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 329,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 330,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 331,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 332,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 333,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 334,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 335,
+      "formula": "平五+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 336,
+      "formula": "平一+2",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 337,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 338,
+      "formula": "平五+3",
+      "mark": "√",
+      "rule": "trail10"
+    }
+  ],
+  "trail20_all": [
+    {
+      "qishu": 240,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 241,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 242,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 243,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 244,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 245,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 246,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 247,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 248,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 249,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 250,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 251,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 252,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 253,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 254,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 255,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 256,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 257,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 258,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 259,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 260,
+      "formula": "平六+6",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 261,
+      "formula": "平六+6",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 262,
+      "formula": "平六+6",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 263,
+      "formula": "平二-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 264,
+      "formula": "平二-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 265,
+      "formula": "平二-5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 266,
+      "formula": "平六+6",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 267,
+      "formula": "平二-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 268,
+      "formula": "平二-5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 269,
+      "formula": "平六+6",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 270,
+      "formula": "平一+5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 271,
+      "formula": "平一+5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 272,
+      "formula": "平一+5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 273,
+      "formula": "平一+5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 274,
+      "formula": "平一+5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 275,
+      "formula": "平一+5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 276,
+      "formula": "平一+5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 277,
+      "formula": "平一+5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 278,
+      "formula": "平一+5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 279,
+      "formula": "平一+5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 280,
+      "formula": "平五-1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 281,
+      "formula": "平五-1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 282,
+      "formula": "平五-1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 283,
+      "formula": "平四-3",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 284,
+      "formula": "平一+6",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 285,
+      "formula": "平一+6",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 286,
+      "formula": "平一+6",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 287,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 288,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 289,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 290,
+      "formula": "平二-2",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 291,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 292,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 293,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 294,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 295,
+      "formula": "平三+2",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 296,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 297,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 298,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 299,
+      "formula": "平二-2",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 300,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 301,
+      "formula": "平二-2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 302,
+      "formula": "平五-5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 303,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 304,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 305,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 306,
+      "formula": "平二-3",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 307,
+      "formula": "平二-3",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 308,
+      "formula": "平二-3",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 309,
+      "formula": "平二-2",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 310,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 311,
+      "formula": "平二-1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 312,
+      "formula": "平二-3",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 313,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 314,
+      "formula": "平五+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 315,
+      "formula": "平五+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 316,
+      "formula": "平五+4",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 317,
+      "formula": "平五+4",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 318,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 319,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 320,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 321,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 322,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 323,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 324,
+      "formula": "平四+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 325,
+      "formula": "平四+2",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 326,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 327,
+      "formula": "平二+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 328,
+      "formula": "平二+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 329,
+      "formula": "平二+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 330,
+      "formula": "平二+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 331,
+      "formula": "平二+2",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 332,
+      "formula": "平五-2",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 333,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 334,
+      "formula": "平五-1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 335,
+      "formula": "平五+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 336,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 337,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 338,
+      "formula": "平五+1",
+      "mark": "√",
+      "rule": "trail20"
+    }
+  ],
+  "trail10_top_pm3": [
+    {
+      "qishu": 240,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 241,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 242,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 243,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 244,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 245,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 246,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 247,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 248,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 249,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 250,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 251,
+      "formula": "平三-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 252,
+      "formula": "平三-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 253,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 254,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 255,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 256,
+      "formula": "平三-5",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 257,
+      "formula": "平三+5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 258,
+      "formula": "平三+5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 259,
+      "formula": "平三+5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 260,
+      "formula": "平三+5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 261,
+      "formula": "平三+5",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 262,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 263,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 264,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 265,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 266,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 267,
+      "formula": "平三+2",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 268,
+      "formula": "平三-3",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 269,
+      "formula": "平三-3",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 270,
+      "formula": "平三-3",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 271,
+      "formula": "平三-3",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 272,
+      "formula": "平三-3",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 273,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 274,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 275,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 276,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 277,
+      "formula": "平三+5",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 278,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 279,
+      "formula": "平三+3",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 280,
+      "formula": "平三+3",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 281,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 282,
+      "formula": "平三+2",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 283,
+      "formula": "平三+4",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 284,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 285,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 286,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 287,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 288,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 289,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 290,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 291,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 292,
+      "formula": "平三-5",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 293,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 294,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 295,
+      "formula": "平三+2",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 296,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 297,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 298,
+      "formula": "平三+5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 299,
+      "formula": "平三+5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 300,
+      "formula": "平三-3",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 301,
+      "formula": "平三-3",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 302,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 303,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 304,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 305,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 306,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 307,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 308,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 309,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 310,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 311,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 312,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 313,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 314,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 315,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 316,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 317,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 318,
+      "formula": "平三-5",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 319,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 320,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 321,
+      "formula": "平三-2",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 322,
+      "formula": "平三-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 323,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 324,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 325,
+      "formula": "平三-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 326,
+      "formula": "平三-1",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 327,
+      "formula": "平三-1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 328,
+      "formula": "平三-1",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 329,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 330,
+      "formula": "平三+3",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 331,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 332,
+      "formula": "平三-3",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 333,
+      "formula": "平三-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 334,
+      "formula": "平三-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 335,
+      "formula": "平三-4",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 336,
+      "formula": "平三-4",
+      "mark": "×",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 337,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    },
+    {
+      "qishu": 338,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail10"
+    }
+  ],
+  "trail20_top_pm3": [
+    {
+      "qishu": 240,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 241,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 242,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 243,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 244,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 245,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 246,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 247,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 248,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 249,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 250,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 251,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 252,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 253,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 254,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 255,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 256,
+      "formula": "平三+6",
+      "mark": "×",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 257,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 258,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 259,
+      "formula": "平三+6",
+      "mark": "√",
+      "rule": "warmup_default"
+    },
+    {
+      "qishu": 260,
+      "formula": "平三-5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 261,
+      "formula": "平三+5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 262,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 263,
+      "formula": "平三+5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 264,
+      "formula": "平三+5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 265,
+      "formula": "平三+5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 266,
+      "formula": "平三+3",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 267,
+      "formula": "平三+3",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 268,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 269,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 270,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 271,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 272,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 273,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 274,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 275,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 276,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 277,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 278,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 279,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 280,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 281,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 282,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 283,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 284,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 285,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 286,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 287,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 288,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 289,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 290,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 291,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 292,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 293,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 294,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 295,
+      "formula": "平三+2",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 296,
+      "formula": "平三+2",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 297,
+      "formula": "平三+2",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 298,
+      "formula": "平三-5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 299,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 300,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 301,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 302,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 303,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 304,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 305,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 306,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 307,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 308,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 309,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 310,
+      "formula": "平三+1",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 311,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 312,
+      "formula": "平三+1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 313,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 314,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 315,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 316,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 317,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 318,
+      "formula": "平三-5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 319,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 320,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 321,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 322,
+      "formula": "平三-5",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 323,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 324,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 325,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 326,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 327,
+      "formula": "平三-1",
+      "mark": "×",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 328,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 329,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 330,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 331,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 332,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 333,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 334,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 335,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 336,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 337,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    },
+    {
+      "qishu": 338,
+      "formula": "平三-5",
+      "mark": "√",
+      "rule": "trail20"
+    }
+  ]
+}

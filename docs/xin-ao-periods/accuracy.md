@@ -7,7 +7,7 @@
 - 四特肖命中：开奖特肖 ∈ 四预测集 → **1**，否则 **0**（表头保留 0/1/2/3/4）
 - 男女肖：女肖＝兔羊鸡猪蛇；其余男肖
 - 工作流：[`README.md`](./README.md) · 算法：[`algorithm.md`](./algorithm.md)
-- **栏目级命中**：[`source-accuracy.md`](./source-accuracy.md)（首页阶梯 / AAA / 四不像 / 杀料 / 图库 / 高手资料 / 平三+6 等；**am1x 已退役**）
+- **栏目级命中**：[`source-accuracy.md`](./source-accuracy.md)（首页阶梯 / AAA / 四不像 / 杀料 / 图库 / 高手资料 / 平三+7 等；**am1x 已退役**）
 - 白名单：[`materials-allowlist.md`](./materials-allowlist.md)
 - 说明：**四特肖赛道自 337 起正式记账**；335/336 不补锁四特肖
 

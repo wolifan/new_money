@@ -34,7 +34,7 @@ You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub re
 2. Browse with human-like delays (single session, serial pages, limited CDN concurrency). On 403/429/captcha: back off, log failure, do not hammer.
 3. Scrape **only** allowlisted columns (fold multi-link groups into one category). **Do not** scrape am1x. **Do not** download the full gallery pack.
 4. Create/update `docs/xin-ao-periods/<期号>/`:
-   - `materials.md` — organized by allowlist; source URLs kept; no fabrication; include 平三+6 禁三肖 formula instance
+   - `materials.md` — organized by allowlist; source URLs kept; no fabrication; include 平三+7 禁三肖 formula instance
    - `gallery/` — **allowlisted 图文 only** + README OCR/read notes
    - `gaoshou.md` — 高手资料 full scrape only for periods ≥337 (`/Article/ar_list/id/82`); do not backfill gaoshou before 337
    - `prediction.md` — lock exactly **two + three + four** 特肖 (三含双、四含三) per algorithm v2.1 (no am1x); reasons must cite specific allowlisted gallery images
