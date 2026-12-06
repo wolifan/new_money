@@ -56,7 +56,8 @@ docs/xin-ao-periods/
 ## 现有期次
 
 - **资料 / 算法 / 命中起点：339**（pre-339 期文件夹、dumps、算法复盘已删）
-- [`339/`](./339/) — 白名单重归后锁 双兔/猪 · 三兔/猪/鼠 · 四兔/猪/鼠/龙（无 am1x；无旺旺）；开码待回填
+- [`339/`](./339/) — 锁 双兔/猪 · 三兔/猪/鼠 · 四兔/猪/鼠/龙；开 **蛇14**，双/三/四均 0（2026-12-06 回填，未改口）
+- [`340/`](./340/) — 锁 双牛/猪 · 三牛/猪/狗 · 四牛/猪/狗/鼠（v2.1 无 am1x）；开码待回填
 
 算法：[`algorithm.md`](./algorithm.md) · 白名单：[`materials-allowlist.md`](./materials-allowlist.md) · 栏目统计：[`source-accuracy.md`](./source-accuracy.md)  
 抓取日程：[`stealth-schedule-plan.md`](./stealth-schedule-plan.md)  
