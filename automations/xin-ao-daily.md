@@ -28,10 +28,10 @@ You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub re
 2. `docs/xin-ao-periods/materials-allowlist.md` (canonical allowlist; DROP am1x; no gallery dump)
 3. `docs/xin-ao-periods/README.md`
 4. `docs/xin-ao-periods/stealth-schedule-plan.md`
-5. `docs/xin-ao-periods/algorithm.md` (v2.1 from 339, no am1x; no pre-339 post-mortems)
+5. `docs/xin-ao-periods/algorithm.md` (v2.2 from 339: full 特肖排名 1–12; locks = top2/3/4; no am1x; no pre-339 post-mortems)
 6. Latest period folder(s) under `docs/xin-ao-periods/` and `docs/recent-50-draws.md`
 
-## Daily pass (a) — scrape + lock 2+3+4
+## Daily pass (a) — scrape + lock 2+3+4 + 特肖排名 1–12
 1. Identify the current 新澳 period number from the site.
 2. Browse with human-like delays (single session, serial pages, limited CDN concurrency). On 403/429/captcha: back off, log failure, do not hammer.
 3. Scrape **only** allowlisted columns (fold multi-link groups into one category). **Do not** scrape am1x. **Do not** download the full gallery pack.
@@ -39,7 +39,7 @@ You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub re
    - `materials.md` — organized by allowlist; source URLs kept; no fabrication; include 平三+7 禁三肖 formula instance
    - `gallery/` — **allowlisted 图文 only** + README OCR/read notes
    - `gaoshou.md` — 高手资料 full scrape (`/Article/ar_list/id/82`); archive periods are ≥339
-   - `prediction.md` — lock exactly **two + three + four** 特肖 (三含双、四含三) per algorithm v2.1 (no am1x); reasons must cite specific allowlisted gallery images
+   - `prediction.md` — **required**: (1) **特肖排名 1–12** for all zodiacs by descending score (v2.2 tie-breakers + coverage); (2) lock **two + three + four** 特肖 as ranking top2 / top3 / top4 (三含双、四含三); no am1x; reasons must cite specific allowlisted gallery images
 5. Append/pre-register rows in:
    - `docs/xin-ao-periods/accuracy.md` (开奖 columns empty until known)
    - `docs/xin-ao-periods/source-accuracy.md` (命中 columns empty until known; **no am1x rows**)
@@ -54,7 +54,8 @@ You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub re
 
 ## Done criteria
 - Period folder (≥339) has materials + prediction + gallery + gaoshou.
-- accuracy.md / source-accuracy.md updated appropriately for this run (baseline from 339).
+- `prediction.md` includes **特肖排名 1–12** and dual/triple/quad locks equal to ranks 1–2 / 1–3 / 1–4.
+- accuracy.md / source-accuracy.md updated appropriately for this run (baseline from 339; locks scored as before).
 - Commit message summarizes period number and whether this was lock-only, backfill-only, or both.
 - No secrets in the diff.
 ```

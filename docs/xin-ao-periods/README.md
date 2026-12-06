@@ -14,16 +14,16 @@
 
 ## 每日两步
 
-### (a) 当日：抓料 + 锁定双 / 三 / 四特肖
+### (a) 当日：抓料 + 特肖排名 1–12 + 锁定双 / 三 / 四特肖
 
 1. Agent 按 [`materials-allowlist.md`](./materials-allowlist.md) 抓取站点最新「新澳」当期资料（首页白名单栏目、专栏折叠类、白名单图文、高手资料等）——**不抓 am1x、不整包图库、不改白名单**——目标窗口 **~14:30 Asia/Shanghai**，见 [`stealth-schedule-plan.md`](./stealth-schedule-plan.md)。  
 2. 新建 / 更新 `docs/xin-ao-periods/<期号>/`（仅 **≥339**）：  
    - `materials.md` — 资料汇编（按白名单分节；保留来源 URL；不编造）  
    - `gallery/` — **仅白名单图文** + README 读图  
    - `gaoshou.md` — 高手资料（活期 ≥339）  
-   - `prediction.md` — **并行锁定** 2 + 3 + 4 特肖（三含双、四含三）  
-   - 计分按 [`algorithm.md`](./algorithm.md) v2.1（无 am1x）；理由必引白名单图库  
-3. 在 [`accuracy.md`](./accuracy.md) 追加双/三/四特肖行（开奖列空）  
+   - `prediction.md` — **必含特肖排名 1–12**（12 肖按分降序；覆盖后定序）+ **并行锁定** 2 + 3 + 4 特肖（= 排名 top2 / top3 / top4；三含双、四含三）  
+   - 计分按 [`algorithm.md`](./algorithm.md) v2.2（无 am1x）；理由必引白名单图库  
+3. 在 [`accuracy.md`](./accuracy.md) 追加双/三/四特肖行（开奖列空；全排名不另计命中，可选备注开奖名次）  
 4. 在 [`source-accuracy.md`](./source-accuracy.md) **预登记**该期各栏目预测摘要（命中列空；**不再登记 am1x**）
 
 ### (b) 次日：再抓 + 回填上期开码
@@ -56,8 +56,8 @@ docs/xin-ao-periods/
 ## 现有期次
 
 - **资料 / 算法 / 命中起点：339**（pre-339 期文件夹、dumps、算法复盘已删）
-- [`339/`](./339/) — 锁 双兔/猪 · 三兔/猪/鼠 · 四兔/猪/鼠/龙；开 **蛇14**，双/三/四均 0（2026-12-06 回填，未改口）
-- [`340/`](./340/) — 锁 双牛/猪 · 三牛/猪/狗 · 四牛/猪/狗/鼠（v2.1 无 am1x）；开码待回填
+- [`339/`](./339/) — 锁 双兔/猪 · 三兔/猪/鼠 · 四兔/猪/鼠/龙 + 排名 1–12；开 **蛇14**（排名第 12），双/三/四均 0（未改口）
+- [`340/`](./340/) — 锁 双牛/猪 · 三牛/猪/狗 · 四牛/猪/狗/鼠 + **特肖排名 1–12**（v2.2 无 am1x）；开码待回填
 
 算法：[`algorithm.md`](./algorithm.md) · 白名单：[`materials-allowlist.md`](./materials-allowlist.md) · 栏目统计：[`source-accuracy.md`](./source-accuracy.md)  
 抓取日程：[`stealth-schedule-plan.md`](./stealth-schedule-plan.md)  

@@ -2,7 +2,7 @@
 
 - 期号文件夹：[`docs/xin-ao-periods/339/`](./)
 - 白名单：[`../materials-allowlist.md`](../materials-allowlist.md)
-- 本期锁定预测：[`prediction.md`](./prediction.md)（双 **兔/猪** · 三 **兔/猪/鼠** · 四 **兔/猪/鼠/龙** · **无 am1x**）
+- 本期锁定预测：[`prediction.md`](./prediction.md)（**特肖排名 1–12** · 双 **兔/猪** · 三 **兔/猪/鼠** · 四 **兔/猪/鼠/龙** · 席位未改口 · **无 am1x**）
 - 跨期命中统计：[`../accuracy.md`](../accuracy.md) · 栏目命中：[`../source-accuracy.md`](../source-accuracy.md)
 - 工作流说明：[`../README.md`](../README.md)
 - 彩种：**新澳（新澳门）only**
