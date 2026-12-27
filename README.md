@@ -17,6 +17,7 @@ Site: https://7.48kk42.com:1888/ · **新澳 only**.
 - **Materials allowlist is frozen** — scrape exactly `docs/xin-ao-periods/materials-allowlist.md`. Do **not** change what is scraped unless the user explicitly asks to change the allowlist.
 - **Algorithm only** — tune scoring / full 1–12 ranking / locks in `docs/xin-ao-periods/algorithm.md` (and related accuracy notes) without expanding or shrinking scrape targets.
 - **Accuracy + algorithm baseline = 339** — `accuracy.md` / `source-accuracy.md` / `algorithm.md` restart at 339 (no pre-339 post-mortems); keep `docs/recent-50-draws.md`.
+- **Automation git landing** — daily runs must push to `origin/main` (`git push origin HEAD:main`). Do not open a PR or leave the result only on a `cursor/*` branch. If the previous period is missing on `main`, recover it before locking the new period.
 
 ## Key paths
 

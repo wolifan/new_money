@@ -1,63 +1,60 @@
-# Automation prompt · 新澳 daily (~14:30 Asia/Shanghai)
+# Automation prompt · 新澳 daily (~13:00 / 14:30 Asia/Shanghai)
 
 Use this as the **Cursor Automation** prompt for repo [`wolifan/new_money`](https://github.com/wolifan/new_money). Paths below are **repo-relative**.
+
+Paste the prompt below into the live Automation. Repo checkout `main` is only the starting point. The Automation tool **Open pull request** must stay **off**.
 
 ---
 
 ## Prompt (copy into Automation)
 
 ```text
-You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub repo.
+你是 New_Money 仓库的执行代理。按本仓库约定跑「新澳」每日工作流。
 
-## Hard rules
-- Read and follow `preferences.md` first.
-- 新澳 only on https://7.48kk42.com:1888/ — ignore other lottery tabs unless asked.
-- Female zodiacs (女肖): 兔、羊、鸡、猪、蛇; all others male (男肖).
-- Materials archive starts at **339** (only create/update period folders ≥339).
-- Materials allowlist is **frozen**: scrape exactly `docs/xin-ao-periods/materials-allowlist.md`. Do NOT change scrape targets unless the user explicitly asks to change the allowlist. Tune algorithm/scoring only.
-- Do NOT invent draws. Do NOT commit secrets/passwords/proxy credentials.
-- Write human-readable outputs under `docs/xin-ao-periods/` (and update accuracy tables there). Raw HTML/JSON may go under `internal/` if needed; never put secrets there either.
+环境从 GitHub 仓库 wolifan/new_money 的 main 检出。检出 main 只表示起点；本轮结果必须直接落到 origin/main。
 
-## Schedule posture
-- Primary window: ~14:30 Asia/Shanghai — human-like browse + anti-bot posture (see `docs/xin-ao-periods/stealth-schedule-plan.md`).
-- No separate crawler app: you scrape/browse and write the docs yourself.
-- Backfill of the previous period’s draw is next-morning / post-draw (not required to finish inside the 14:30 lock pass unless the previous draw is already known).
+必读（仓库内，按顺序）：
+- preferences.md
+- docs/xin-ao-periods/materials-allowlist.md
+- docs/xin-ao-periods/stealth-schedule-plan.md
+- docs/xin-ao-periods/README.md
+- docs/xin-ao-periods/algorithm.md
+- automations/xin-ao-daily.md
+- docs/recent-50-draws.md 与最新 docs/xin-ao-periods/<期号>/
 
-## Read these before acting
-1. `preferences.md`
-2. `docs/xin-ao-periods/materials-allowlist.md` (canonical allowlist; DROP am1x; no gallery dump)
-3. `docs/xin-ao-periods/README.md`
-4. `docs/xin-ao-periods/stealth-schedule-plan.md`
-5. `docs/xin-ao-periods/algorithm.md` (v2.2 from 339: full 特肖排名 1–12; locks = top2/3/4; no am1x; no pre-339 post-mortems)
-6. Latest period folder(s) under `docs/xin-ao-periods/` and `docs/recent-50-draws.md`
+规则：
+- 仅新澳 https://7.48kk42.com:1888/；忽略其他彩种 Tab
+- 拟人浏览：限速、随机停顿、单会话；遇验证码/封锁则退避并写明，禁止猛刷
+- 女肖=兔羊鸡猪蛇；每期必须输出特肖排名 1–12，并锁双+三+四特肖（=排名 top2/top3/top4；三含双、四含三）
+- 资料期号文件夹仅 ≥339；白名单冻结：只采 materials-allowlist.md 列出的栏目，禁止擅自增删采集项；算法可调、采集范围不可自改
+- 不采 am1x；不下载整包图库，只下白名单图文（挂牌/传真/跑马/跑狗/四不像/看图找生肖/美女报码等）
+- 高手资料 `/Article/ar_list/id/82` 全量抓；活期归档 ≥339
+- 算法现行 v2.2（无 am1x）。公式禁三肖：359 起默认平三+1；339–358 历史行仍按当时平三+7，不要改口
+- 理由必须引用具体白名单图库证据
+- 不编造开奖；不提交密钥/密码
+- 不要改口已锁定的往期预测；已回填的往期不要重写回填时间或命中结果
+- 产物写入本仓库 docs/xin-ao-periods/<期号>/
 
-## Daily pass (a) — scrape + lock 2+3+4 + 特肖排名 1–12
-1. Identify the current 新澳 period number from the site.
-2. Browse with human-like delays (single session, serial pages, limited CDN concurrency). On 403/429/captcha: back off, log failure, do not hammer.
-3. Scrape **only** allowlisted columns (fold multi-link groups into one category). **Do not** scrape am1x. **Do not** download the full gallery pack.
-4. Create/update `docs/xin-ao-periods/<期号>/`:
-   - `materials.md` — organized by allowlist; source URLs kept; no fabrication; include 平三+7 禁三肖 formula instance
-   - `gallery/` — **allowlisted 图文 only** + README OCR/read notes
-   - `gaoshou.md` — 高手资料 full scrape (`/Article/ar_list/id/82`); archive periods are ≥339
-   - `prediction.md` — **required**: (1) **特肖排名 1–12** for all zodiacs by descending score (v2.2 tie-breakers + coverage); (2) lock **two + three + four** 特肖 as ranking top2 / top3 / top4 (三含双、四含三); no am1x; reasons must cite specific allowlisted gallery images
-5. Append/pre-register rows in:
-   - `docs/xin-ao-periods/accuracy.md` (开奖 columns empty until known)
-   - `docs/xin-ao-periods/source-accuracy.md` (命中 columns empty until known; **no am1x rows**)
-6. If useful, refresh `docs/recent-50-draws.md`.
+连续性（硬条件）：
+- 开工先看当前 main 上最新期号文件夹。上期若已锁定，只回填开奖，不重锁、不重写锁定内容。
+- 若上期文件夹在当前 main 上缺失：先查 origin/main、未合并的 cursor/xin-ao-daily-workflow-* 分支和未合并 PR。若上期锁定还在那些地方，先把上期资料接回 main，再回填；禁止写成「无快照，不事后补锁」。
+- 禁止因为 main 上看不到上期，就重做上期回填或覆盖上期锁定。
 
-## Backfill pass (b) — when previous draw is known
-1. Confirm previous period 特码/特肖 from the site.
-2. Fill actual results in that period’s `prediction.md`.
-3. Update `docs/xin-ao-periods/accuracy.md` cumulative rates.
-4. Update `docs/xin-ao-periods/source-accuracy.md` per-source hits and any weight notes.
-5. If a new period has already started, also run pass (a) for the new period.
+Git 落地（硬条件，完成标准）：
+- 禁止开 Pull Request。
+- 禁止把结果只留在 cursor/* 或其他侧分支。
+- 禁止 force push。
+- 在当前工作分支提交后，必须执行：git push origin HEAD:main
+- 推完后执行 git fetch origin main，核对 origin/main 已包含本次提交，且 docs/xin-ao-periods/<本期>/prediction.md 已在 origin/main 上。
+- 若只能推到侧分支、或 origin/main 对不上本次提交：本轮判定失败，简报写明失败原因。开 PR 或推到侧分支不算完成。
 
-## Done criteria
-- Period folder (≥339) has materials + prediction + gallery + gaoshou.
-- `prediction.md` includes **特肖排名 1–12** and dual/triple/quad locks equal to ranks 1–2 / 1–3 / 1–4.
-- accuracy.md / source-accuracy.md updated appropriately for this run (baseline from 339; locks scored as before).
-- Commit message summarizes period number and whether this was lock-only, backfill-only, or both.
-- No secrets in the diff.
+本轮任务：
+1) 若上期已开奖未回填：回填该期 prediction.md，并更新 accuracy.md、source-accuracy.md、docs/recent-50-draws.md
+2) 确定当期 N：按白名单抓 materials；白名单图文下载+读图；gaoshou 全量（≥339）
+3) 按 algorithm.md 现行 v2.2（无 am1x）写出特肖排名 1–12，并锁定 2/3/4 特肖，写 prediction.md；accuracy 与 source-accuracy 预登记（无 am1x 行）
+4) 按上面的 Git 落地规则推到 origin/main 并核对；简报：期号、锁定、回填命中（若有）、阻断、commit、origin/main 核对结果
+
+说明：定时窗口约 13:00 Asia/Shanghai 以锁码为主；上期回填可在已开奖后同跑，不必强行塞进锁码窗口。
 ```
 
 ---
@@ -67,8 +64,10 @@ You are running the New_Money 新澳 (Xin'ao) daily workflow from this GitHub re
 | Setting | Suggestion |
 |:---|:---|
 | Repo | `wolifan/new_money` |
-| Trigger | Daily ~**14:30 Asia/Shanghai** (plus optional morning backfill) |
+| Branch | `main` |
+| Trigger | Daily ~**13:00 / 14:30 Asia/Shanghai** |
 | Prompt source | This file |
-| Tools | Browser / computer-use as available; commit+push allowed for docs under `docs/xin-ao-periods/` |
+| Open pull request | **Off** |
+| Tools | Browser / computer-use as available; commit + `git push origin HEAD:main` required; do not open a PR |
 
 See also: [`docs/xin-ao-periods/README.md`](../docs/xin-ao-periods/README.md) · [`docs/xin-ao-periods/stealth-schedule-plan.md`](../docs/xin-ao-periods/stealth-schedule-plan.md)

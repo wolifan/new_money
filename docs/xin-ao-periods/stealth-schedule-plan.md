@@ -58,8 +58,8 @@
 
 | 窗口（Asia/Shanghai） | 做什么 | 不做 |
 |:---|:---|:---|
-| **~14:30**（Project/AI 定时或用户触发） | Agent 拟人抓取当期；刷新 materials/gallery/gaoshou；**锁定** 2+3+4；accuracy / source-accuracy **预登记** | 不强制回填上期（除非开奖已出且本轮顺带确认） |
-| **开奖后 / 次日上午**（定时或用户触发） | Agent 确认上期特码；回填 `prediction.md`；更新 `accuracy.md` + `source-accuracy.md`；若已换期再跑 (a) | 不改口已锁定的上期双/三/四席 |
+| **~14:30**（Project/AI 定时或用户触发） | Agent 拟人抓取当期；刷新 materials/gallery/gaoshou；**锁定** 2+3+4；accuracy / source-accuracy **预登记**；提交后推到 `origin/main` 并核对 | 不强制回填上期（除非开奖已出且本轮顺带确认）；禁止只开 PR 或只留侧分支 |
+| **开奖后 / 次日上午**（定时或用户触发） | Agent 确认上期特码；回填 `prediction.md`；更新 `accuracy.md` + `source-accuracy.md`；若已换期再跑 (a) | 不改口已锁定的上期双/三/四席；结果必须进 `origin/main`，禁止只开 PR |
 | 失败补偿 | 退避重试；仍失败写 internal 备注并告知用户 | 无监督狂重试 |
 
 开奖常晚于 14:30 → **14:30 ≈ 锁定期料**；**回填 ≈ 次日 / 开奖确认**。
