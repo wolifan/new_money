@@ -4,7 +4,7 @@
 - 确认日期：**2026-12-05 Asia/Shanghai**（用户确认名单；同日回测选定公式档）
 - **冻结（2026-12-05）**：抓取范围固定为本表；**除非用户明确要求改白名单**，否则只改 [`algorithm.md`](./algorithm.md) 计分，不增删抓取栏目
 - 用途：每期 `materials.md` / 图库 / 计分只收本表栏目；多链接同名栏目 **折叠为一类**
-- 算法：[`algorithm.md`](./algorithm.md) v2.1（**不含 am1x**）· 工作流：[`README.md`](./README.md)
+- 算法：[`algorithm.md`](./algorithm.md) v2.3（**不含 am1x**）· 工作流：[`README.md`](./README.md)
 - 禁三肖选型证据：[`../../internal/jin3-formula-tune/recommendation.md`](../../internal/jin3-formula-tune/recommendation.md)
 
 ---
@@ -39,7 +39,7 @@
 
 | 项 | 处理 |
 |:---|:---|
-| **am1x（澳门一肖）整站** | **不再抓取**；v2.1 **不计分**；`source-accuracy` 历史行保留但标注已退役，新期不预登记 |
+| **am1x（澳门一肖）整站** | **不再抓取**；v2.3 **不计分**；`source-accuracy` 历史行保留但标注已退役，新期不预登记 |
 | **其它图库整包** | 停止 listul/info 整包下载；只留白名单图文解读图（挂牌 / 传真 / 跑马 / 跑狗 / 四不像 / 看图找生肖 / 美女报码等） |
 | **旺旺心水图文** | **DROP**：站点未见独立栏目/图；不再收录、不计缺口 |
 

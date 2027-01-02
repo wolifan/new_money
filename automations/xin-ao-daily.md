@@ -29,7 +29,7 @@ Paste the prompt below into the live Automation. Repo checkout `main` is only th
 - 资料期号文件夹仅 ≥339；白名单冻结：只采 materials-allowlist.md 列出的栏目，禁止擅自增删采集项；算法可调、采集范围不可自改
 - 不采 am1x；不下载整包图库，只下白名单图文（挂牌/传真/跑马/跑狗/四不像/看图找生肖/美女报码等）
 - 高手资料 `/Article/ar_list/id/82` 全量抓；活期归档 ≥339
-- 算法现行 v2.2（无 am1x）。公式禁三肖：359 起默认平三+1；339–358 历史行仍按当时平三+7，不要改口
+- 算法现行 v2.3（无 am1x）。公式禁三肖：359 起默认平三+1；339–358 历史行仍按当时平三+7，不要改口。红字解六肖锁码时已挂出才给前排加分
 - 理由必须引用具体白名单图库证据
 - 不编造开奖；不提交密钥/密码
 - 不要改口已锁定的往期预测；已回填的往期不要重写回填时间或命中结果
@@ -51,7 +51,7 @@ Git 落地（硬条件，完成标准）：
 本轮任务：
 1) 若上期已开奖未回填：回填该期 prediction.md，并更新 accuracy.md、source-accuracy.md、docs/recent-50-draws.md
 2) 确定当期 N：按白名单抓 materials；白名单图文下载+读图；gaoshou 全量（≥339）
-3) 按 algorithm.md 现行 v2.2（无 am1x）写出特肖排名 1–12，并锁定 2/3/4 特肖，写 prediction.md；accuracy 与 source-accuracy 预登记（无 am1x 行）
+3) 按 algorithm.md 现行 v2.3（无 am1x）写出特肖排名 1–12，并锁定 2/3/4 特肖，写 prediction.md；accuracy 与 source-accuracy 预登记（无 am1x 行）
 4) 按上面的 Git 落地规则推到 origin/main 并核对；简报：期号、锁定、回填命中（若有）、阻断、commit、origin/main 核对结果
 
 说明：定时窗口约 13:00 Asia/Shanghai 以锁码为主；上期回填可在已开奖后同跑，不必强行塞进锁码窗口。

@@ -26,7 +26,7 @@ Site: https://7.48kk42.com:1888/ · **新澳 only**.
 | [`preferences.md`](./preferences.md) | Project rules (zodiac sexes, frozen allowlist, algorithm pointers, schedule) |
 | [`docs/xin-ao-periods/`](./docs/xin-ao-periods/) | Period workflow root |
 | [`docs/xin-ao-periods/README.md`](./docs/xin-ao-periods/README.md) | Daily (a)/(b) steps |
-| [`docs/xin-ao-periods/algorithm.md`](./docs/xin-ao-periods/algorithm.md) | Prediction algorithm v2.2 (from 339; **特肖排名 1–12** + locks; tunable) |
+| [`docs/xin-ao-periods/algorithm.md`](./docs/xin-ao-periods/algorithm.md) | Prediction algorithm v2.3 (from 339 archive; **特肖排名 1–12** + locks; tunable) |
 | [`docs/xin-ao-periods/materials-allowlist.md`](./docs/xin-ao-periods/materials-allowlist.md) | **Frozen** scrape allowlist |
 | [`docs/xin-ao-periods/accuracy.md`](./docs/xin-ao-periods/accuracy.md) | 双 / 三 / 四特肖 hit tables (from 339) |
 | [`docs/xin-ao-periods/source-accuracy.md`](./docs/xin-ao-periods/source-accuracy.md) | Per-source hit tracking (from 339) |
