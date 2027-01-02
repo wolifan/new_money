@@ -9,6 +9,7 @@
 **执行**：本工作流由 **本 Project 的 AI Agent** 完成（用户要求、Cloud 定时、或约 **14:30 Asia/Shanghai**）。  
 **Git 落地**：定时任务结果必须进 `origin/main`。禁止只开 PR、禁止只留在 `cursor/*` 侧分支。上期文件夹若在 `main` 上缺失，先从侧分支 / 未合并 PR 接回，再回填；不得写成「无快照，不事后补锁」。详见 [`preferences.md`](../../preferences.md) 与 [`automations/xin-ao-daily.md`](../../automations/xin-ao-daily.md)。  
 **资料白名单**（**冻结**）：[`materials-allowlist.md`](./materials-allowlist.md)（**无 am1x**；图库非整包）——抓取范围勿改，除非用户明确要求改白名单；日常只改 [`algorithm.md`](./algorithm.md) 计分。  
+**下次改算法**：v2.3 从 2027-002 起算，回填满 100 期（2027-101）再评估。当前 0/100。满 20、满 50 只检查执行。  
 **拟人抓取计划**：[`stealth-schedule-plan.md`](./stealth-schedule-plan.md)
 
 ---

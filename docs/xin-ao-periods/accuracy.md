@@ -9,6 +9,7 @@
 - **特肖排名 1–12**：每期 `prediction.md` 必写；**命中统计仍只按双/三/四席**（不另开排名命中表）。回填时可在备注写开奖特肖落在第几名（可选）
 - 男女肖：女肖＝兔羊鸡猪蛇；其余男肖
 - 工作流：[`README.md`](./README.md) · 算法：[`algorithm.md`](./algorithm.md) v2.3（2027-001 及以前锁定不改口；2027-002 已按 v2.3 重锁）
+- **v2.3 评估进度**：从 2027-002 起算，满 100 期（2027-101）再考虑改算法。当前 **0/100**（002 待开奖）。每期回填后把已回填期数加 1
 - **栏目级命中**：[`source-accuracy.md`](./source-accuracy.md)（首页阶梯 / AAA / 四不像 / 杀料 / 图库 / 高手资料 / 平三+1 等；**am1x 已退役**）
 - 白名单：[`materials-allowlist.md`](./materials-allowlist.md)
 - 说明：**资料 / 算法 / 命中起点均为 339**。近 50 期开奖见 [`../recent-50-draws.md`](../recent-50-draws.md)（**不变**）
@@ -162,3 +163,4 @@
 2. 写入 `prediction.md`「实际结果」（双 + 三 + 四特肖命中数）。  
 3. 更新本文件三张表同行；分别刷新双 / 三 / 四特肖累计准确率。  
 4. **同步** [`source-accuracy.md`](./source-accuracy.md)：按栏目规则填命中、刷新累计率与「规律」备注。
+5. 若本期属于 v2.3 评估窗口（2027-002 起），把「v2.3 评估进度」加 1，并同步改 [`algorithm.md`](./algorithm.md) 与 [`source-accuracy.md`](./source-accuracy.md) 里的进度。满 100 期（2027-101）之前不改算法权重。
